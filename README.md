@@ -24,8 +24,8 @@ The project follows a structured approach using Page Object Model (POM) for bett
 * **Language:** Java
 * **Automation Tool:** Selenium WebDriver
 * **Testing Framework:** TestNG
-* **Build Tool:** (Add if using Maven/Gradle)
-* **IDE:** VS Code / IntelliJ IDEA / Eclipse
+* **Build Tool:**Maven
+* **IDE:** Eclipse
 
 ---
 
